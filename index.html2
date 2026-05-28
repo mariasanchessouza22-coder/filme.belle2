@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto Filmes</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎬 Meus Filmes Favoritos</h1>
+    <p>Projeto com HTML, CSS e JavaScript</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Minha Culpa -->
+    <div class="card">
+      <img src="img/minha-culpa.jpg" alt="Minha Culpa">
+
+      <div class="info">
+        <h2>Minha Culpa</h2>
+
+        <p>
+          Um romance cheio de emoção, paixão
+          e grandes desafios entre Noah e Nick.
+        </p>
+
+        <button onclick="verFilme('Minha Culpa')">
+          Ver Filme
+        </button>
+      </div>
+    </div>
+
+    <!-- Maze Runner -->
+    <div class="card">
+      <img src="img/maze-runner.jpg" alt="Maze Runner">
+
+      <div class="info">
+        <h2>Maze Runner</h2>
+
+        <p>
+          Jovens presos em um labirinto precisam
+          sobreviver e descobrir a verdade.
+        </p>
+
+        <button onclick="verFilme('Maze Runner')">
+          Ver Filme
+        </button>
+      </div>
+    </div>
+
+    <!-- Meu Demônio Favorito -->
+    <div class="card">
+      <img src="img/meu-demonio.jpg" alt="Meu Demônio Favorito">
+
+      <div class="info">
+        <h2>Meu Demônio Favorito</h2>
+
+        <p>
+          Romance, fantasia e mistério entre
+          uma empresária e um demônio poderoso.
+        </p>
+
+        <button onclick="verFilme('Meu Demônio Favorito')">
+          Ver Filme
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
